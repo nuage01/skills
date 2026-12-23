@@ -1,0 +1,44 @@
+{
+  "timesheet_url": "https://YOUR-COMPANY.saviom.com/PATH/TO/TIMESHEET",
+  "week_url_template": null,
+  "default_manager": "FIRSTNAME LASTNAME",
+  "hours_per_day": 7.5,
+  "work_days": ["mon", "tue", "wed", "thu", "fri"],
+  "date_format": "%d/%m/%Y",
+
+  "categories": {
+    "opex":    { "category": "Opex",    "project": null, "task": null },
+    "capex":   { "category": "Capex",   "project": null, "task": null },
+    "holiday": { "category": "Holiday", "project": null, "task": null }
+  },
+
+  "activity_rules": {
+    "opex":    ["research", "R&D", "exploration", "proof of concept", "POC", "tech watch", "veille", "training", "formation"],
+    "capex":   ["new feature", "feature development", "developing", "maintenance of our projects", "maintaining", "bug fixing", "refactoring"],
+    "holiday": ["holiday", "vacation", "day off", "leave", "congé", "congés", "férié", "public holiday", "RTT"]
+  },
+
+  "row_mode": "reuse",
+
+  "selectors": {
+    "frame": null,
+    "ready": "CSS OF AN ELEMENT VISIBLE ONLY WHEN THE TIMESHEET IS LOADED",
+    "week_field": null,
+    "week_label": null,
+    "row": "CSS MATCHING EACH TIMESHEET LINE, e.g. table.timesheet tbody tr",
+    "add_row_button": "CSS OF THE 'ADD LINE' BUTTON",
+    "project_field": null,
+    "category_field": { "selector": "CSS INSIDE A ROW, e.g. select[name*=category]", "kind": "select" },
+    "task_field": null,
+    "comment_field": null,
+    "day_hours": "CSS INSIDE A ROW, with {day_index} 0=Mon..6=Sun, {day} mon..sun, {date} 2026-12-21 or {date_fmt}",
+    "manager_field": { "selector": "CSS OF THE MANAGER / APPROVER FIELD", "kind": "select" },
+    "save_button": "CSS OF THE SAVE BUTTON (never the Submit button)",
+    "save_confirmation": null,
+    "error_message": null
+  },
+
+  "forbidden_click_pattern": "\\b(submit|send|soumettre|envoyer|approve|valider)\\b",
+  "slow_mo_ms": 80,
+  "timeout_ms": 15000
+}
